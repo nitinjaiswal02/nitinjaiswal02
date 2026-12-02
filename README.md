@@ -1,72 +1,36 @@
-# Hi, I'm Nitin Jaiswal 👋
+# Nitin Jaiswal
 
-## 🚀 About Me
+### Full-Stack Developer | MERN · AI · Web3
 
-Full Stack Developer focused on building scalable web applications and exploring Blockchain technology.
+I build full-stack applications that solve practical problems, from student and career tools to AI-powered workflows and blockchain experiments. I enjoy working across the stack—from designing responsive interfaces and APIs to integrating databases and smart contracts.
 
-- Currently building and improving real-world full-stack applications
-- Learning System Design, Smart Contracts, Web3, and Advanced Backend Architecture
-- Experienced with React, Node.js, Express, MongoDB, Firebase
-- Exploring Solidity, Hardhat, Ethereum, and Solana
-- Interested in building products that solve real user problems
-- Constantly improving DSA and problem-solving skills
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nitin-jaiswal-219545328)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:nitinjaiswal49@gmail.com)
 
-### Tech Stack
+## Selected Projects
 
-- Frontend: React, JavaScript, HTML, CSS
-- Backend: Node.js, Express.js
-- Database: MongoDB
-- Authentication: Firebase Authentication
-- Blockchain: Solidity, Hardhat
-- Tools: Git, GitHub, Render, Vercel
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| [CampusCare](https://github.com/nitinjaiswal02/campusCare) | College issue and service management platform inspired by IT service workflows. | React, Node.js, Express, MongoDB |
+| [Smart AI Job Tracker](https://github.com/nitinjaiswal02/Smart-AI-Job-Tracker) · [Live demo](https://smart-ai-job-tracker.vercel.app) | AI-powered career platform for managing applications, resumes, interviews, and job-search workflows. | JavaScript, React, Node.js, AI |
+| [AI Trading Research Assistant](https://github.com/nitinjaiswal02/ai-trading-research-assistant) · [Live demo](https://ai-trading-research-assistant-five.vercel.app) | Turns natural-language trading questions into structured experiments and flags missing details. | React, Express, Groq API |
+| [Will Protocol](https://github.com/nitinjaiswal02/Will-Protocol) | Blockchain inheritance protocol exploring inactivity-based asset transfers. | Solidity, Hardhat, TypeScript, Ethers.js |
+| [Backend Ledger](https://github.com/nitinjaiswal02/Backend-Ledger) | Banking backend project focused on authentication, account management, and transaction processing. | JavaScript, Node.js, Express, MongoDB |
+| [RentApp](https://github.com/nitinjaiswal02/RentApp) · [Live demo](https://rent-app-ecru-nine.vercel.app) | Rental property platform with authentication and property workflows. | React, Node.js, Express, MongoDB, Firebase |
 
-### Featured Projects
+## Technical Skills
 
-#### RentApp
-Property and tenant management platform with:
-- Firebase Authentication
-- Property Management
-- Tenant Management
-- Rent Tracking
-- Payment History
-- Secure User-Based Data Isolation
-- REST API Backend
-- MongoDB Integration
-- MERN Stack Architecture
+- **Frontend:** React, JavaScript, TypeScript, HTML, CSS
+- **Backend:** Node.js, Express.js, REST APIs
+- **Data & identity:** MongoDB, Firebase Authentication
+- **AI integrations:** Groq / OpenAI-compatible APIs
+- **Blockchain:** Solidity, Hardhat, Ethers.js; exploring Ethereum, Polygon, and Solana
+- **Tools & deployment:** Git, GitHub, Vercel, Render, Terraform
 
-#### Ledger Backend
-Production-oriented backend application with:
-- Modular Folder Structure
-- REST API Architecture
-- MongoDB Integration
-- Authentication & Authorization
-- Controller-Service Separation
-- Scalable Backend Design
-- Environment-Based Configuration
-- Production Deployment Ready
+## Current Focus
 
-#### Solana Faucet UI
-Web3 frontend application for Solana ecosystem with:
-- Solana Wallet Integration
-- Devnet Support
-- Token Airdrop Interface
-- Responsive User Interface
-- React-Based Architecture
-- Web3 User Experience
+Building useful full-stack products, strengthening backend and system-design fundamentals, and learning to develop and test smart contracts responsibly.
 
-### Currently Learning
+---
 
-- System Design
-- Advanced Backend Architecture
-- Smart Contracts
-- Web3 Development
-
-### Connect With Me
-
-LinkedIn:
-www.linkedin.com/in/nitin-jaiswal-219545328
-
-Email:
-nitinjaiswal49@gmail.com
-
-⭐ Always learning, building, and improving.
+*Based in India · Always learning, building, and improving.*
