@@ -16,14 +16,49 @@ I enjoy turning ideas into responsive products with thoughtful frontend experien
 
 ## 🚀 Featured Projects
 
-| Project | Description | Built with |
-| --- | --- | --- |
-| [Smart AI Job Tracker](https://github.com/nitinjaiswal02/Smart-AI-Job-Tracker) · [Live demo](https://smart-ai-job-tracker.vercel.app) | AI-powered workspace for organizing job applications, resumes, interviews, and career-search tasks. | React · JavaScript · Node.js · AI |
-| [AI Trading Research Assistant](https://github.com/nitinjaiswal02/ai-trading-research-assistant) · [Live demo](https://ai-trading-research-assistant-five.vercel.app) | Converts trading questions into structured research experiments and highlights missing details. | React · Express · Groq API |
-| [CampusCare](https://github.com/nitinjaiswal02/campusCare) | College issue and service management platform inspired by IT service workflows. | React · Node.js · Express · MongoDB |
-| [Will Protocol](https://github.com/nitinjaiswal02/Will-Protocol) | Blockchain inheritance protocol exploring inactivity-based asset transfers. | Solidity · Hardhat · TypeScript · Ethers.js |
-| [Backend Ledger](https://github.com/nitinjaiswal02/Backend-Ledger) | Banking backend focused on authentication, account management, and transaction processing. | Node.js · Express · MongoDB |
-| [RentApp](https://github.com/nitinjaiswal02/RentApp) · [Live demo](https://rent-app-ecru-nine.vercel.app) | Rental property platform with authentication and property-management workflows. | React · Node.js · Express · MongoDB · Firebase |
+<p>A selection of projects I've built across AI, web development, fintech, and blockchain.</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💼 <a href="https://github.com/nitinjaiswal02/Smart-AI-Job-Tracker">Smart AI Job Tracker</a></h3>
+      <p>An AI-powered workspace for organizing applications, resumes, interviews, and career-search tasks.</p>
+      <p><strong>Built with:</strong> React · JavaScript · Node.js · AI</p>
+      <a href="https://smart-ai-job-tracker.vercel.app">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏠 <a href="https://github.com/nitinjaiswal02/RentApp">RentApp</a></h3>
+      <p>A rental property platform with authentication and property-management workflows.</p>
+      <p><strong>Built with:</strong> React · Node.js · Express · MongoDB · Firebase</p>
+      <a href="https://rent-app-ecru-nine.vercel.app">Live demo</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 <a href="https://github.com/nitinjaiswal02/campusCare">CampusCare</a></h3>
+      <p>A college issue and service management platform inspired by IT service workflows.</p>
+      <p><strong>Built with:</strong> React · Node.js · Express · MongoDB</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🔗 <a href="https://github.com/nitinjaiswal02/Will-Protocol">Will Protocol</a></h3>
+      <p>A blockchain inheritance protocol exploring inactivity-based asset transfers.</p>
+      <p><strong>Built with:</strong> Solidity · Hardhat · TypeScript · Ethers.js</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🏦 <a href="https://github.com/nitinjaiswal02/Backend-Ledger">Backend Ledger</a></h3>
+      <p>A banking backend focused on authentication, account management, and transaction processing.</p>
+      <p><strong>Built with:</strong> Node.js · Express · MongoDB</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📈 <a href="https://github.com/nitinjaiswal02/ai-trading-research-assistant">AI Trading Research Assistant</a></h3>
+      <p>Turns trading questions into structured research experiments and highlights missing details.</p>
+      <p><strong>Built with:</strong> React · Express · Groq API</p>
+      <a href="https://ai-trading-research-assistant-five.vercel.app">Live demo</a>
+    </td>
+  </tr>
+</table>
 
 ## 🧰 Tech Stack
 
